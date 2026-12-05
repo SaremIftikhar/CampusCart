@@ -1,1 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse student-listed books, laptops, hostel essentials, stationery and accessories.">
+<title>CampusCart | Marketplace</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="CampusCart home">Campus<b>Cart</b></a>
+<input type="checkbox" id="nav-toggle" class="sr" aria-label="Toggle menu"><label for="nav-toggle" class="burger" aria-hidden="true">&#9776;</label>
+<nav class="nav" aria-label="Main"><ul>
+<li><a href="index.html">Home</a></li>
+<li class="has-menu"><a href="marketplace.html" class="active">Marketplace</a><ul class="menu"><li><a href="marketplace.html#books">Books &amp; Study Material</a></li><li><a href="marketplace.html#electronics">Laptops &amp; Electronics</a></li><li><a href="marketplace.html#hostel">Hostel Essentials</a></li><li><a href="marketplace.html#stationery">Academic Stationery</a></li><li><a href="marketplace.html#accessories">Student Accessories</a></li></ul></li>
+<li><a href="sell.html">Sell an Item</a></li><li><a href="contact.html">Contact Us</a></li></ul>
+<a href="marketplace.html#search">&#128269; Search</a>
+</nav>
+</div></header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Marketplace</h1><p>Browse 20 student listings across five categories.</p>
+<div id="search"><label class="sr" for="q">Search products</label><input id="q" type="search" placeholder="Search books, laptops, lamps..." autocomplete="off"></div>
+</div></section>
+<div class="wrap"><input class="sr" type="radio" name="f" id="f-all" checked><input class="sr" type="radio" name="f" id="f-books"><input class="sr" type="radio" name="f" id="f-tech"><input class="sr" type="radio" name="f" id="f-hostel"><input class="sr" type="radio" name="f" id="f-stat"><input class="sr" type="radio" name="f" id="f-acc">
+<div class="tabs" role="group" aria-label="Filter by category"><label for="f-all">All</label><label for="f-books">Books</label><label for="f-tech">Electronics</label><label for="f-hostel">Hostel</label><label for="f-stat">Stationery</label><label for="f-acc">Accessories</label></div>
+<section class="sec" id="books"><h2>Books &amp; Study Material</h2><div class="grid">
+<article class="card" id="p-ds"><div class="thumb"><img src="images/books/data-structures.jpg" alt="Data structures textbook with a tree diagram on the cover" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Data Structures</span></p><h3>Data Structures in C++</h3><p class="meta">Sold by Ayesha K. · BS CS</p>
+<p class="price">PKR 1,800</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-calc"><div class="thumb"><img src="images/books/calculus.jpg" alt="Orange calculus textbook with an integral sign" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Calculus</span></p><h3>Calculus Textbook</h3><p class="meta">Sold by Hamza R. · BS EE</p>
+<p class="price">PKR 2,200</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-pf"><div class="thumb"><img src="images/books/programming.jpg" alt="Programming fundamentals book with curly braces" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Programming</span></p><h3>Programming Fundamentals</h3><p class="meta">Sold by Sana M. · BS SE</p>
+<p class="price">PKR 1,500</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-notes"><div class="thumb"><img src="images/books/notes.jpg" alt="Stack of bound engineering lecture notes" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Used Notes</span></p><h3>Engineering Notes Bundle</h3><p class="meta">Sold by Bilal A. · BS CE</p>
+<p class="price">PKR 600</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+</div></section>
+<section class="sec" id="electronics"><h2>Laptops &amp; Electronics</h2><div class="grid">
+<article class="card" id="p-laptop"><div class="thumb"><img src="images/electronics/laptop.jpg" alt="Second-hand laptop showing lines of code" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Second-Hand Laptop</span></p><h3>Dell Latitude i5, 8GB RAM</h3><p class="meta">Sold by Usman T. · BS CS</p>
+<p class="price">PKR 48,000</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-kb"><div class="thumb"><img src="images/electronics/keyboard.jpg" alt="Mechanical keyboard with colored keys" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Keyboards</span></p><h3>Mechanical Keyboard</h3><p class="meta">Sold by Zara H. · BBA</p>
+<p class="price">PKR 3,500</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-mouse"><div class="thumb"><img src="images/electronics/mouse.jpg" alt="Purple wireless computer mouse" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Computer Mouse</span></p><h3>Wireless Mouse</h3><p class="meta">Sold by Daniyal S. · BS DS</p>
+<p class="price">PKR 1,200</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-hp"><div class="thumb"><img src="images/electronics/headphones.jpg" alt="Purple over-ear headphones" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Headphones</span></p><h3>Over-Ear Headphones</h3><p class="meta">Sold by Maryam F. · BS AI</p>
+<p class="price">PKR 2,800</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+</div></section>
+<section class="sec" id="hostel"><h2>Hostel Essentials</h2><div class="grid">
+<article class="card" id="p-lamp"><div class="thumb"><img src="images/hostel/lamp.jpg" alt="Orange LED table lamp glowing over a desk" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Table Lamps</span></p><h3>LED Table Lamp</h3><p class="meta">Sold by Ali N. · BS ME</p>
+<p class="price">PKR 1,100</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-kettle"><div class="thumb"><img src="images/hostel/kettle.jpg" alt="Electric kettle with black handle" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Electric Kettles</span></p><h3>Electric Kettle 1.8L</h3><p class="meta">Sold by Hira Q. · BS CS</p>
+<p class="price">PKR 2,400</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-table"><div class="thumb"><img src="images/hostel/study-table.jpg" alt="Folding study table with books on top" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Study Tables</span></p><h3>Folding Study Table</h3><p class="meta">Sold by Faizan B. · BS CE</p>
+<p class="price">PKR 4,500</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-bed"><div class="thumb"><img src="images/hostel/bedsheets.jpg" alt="Folded stack of striped bedsheets" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Bedsheets</span></p><h3>Cotton Bedsheet Set</h3><p class="meta">Sold by Noor J. · BBA</p>
+<p class="price">PKR 1,900</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+</div></section>
+<section class="sec" id="stationery"><h2>Academic Stationery</h2><div class="grid">
+<article class="card" id="p-nb"><div class="thumb"><img src="images/stationery/notebooks.jpg" alt="Three spiral notebooks in orange and purple" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Notebooks</span></p><h3>Ruled Notebooks Pack of 3</h3><p class="meta">Sold by Rida E. · BS SE</p>
+<p class="price">PKR 650</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-cal"><div class="thumb"><img src="images/stationery/calculator.jpg" alt="Scientific calculator with a green display" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Calculators</span></p><h3>Scientific Calculator</h3><p class="meta">Sold by Talha W. · BS EE</p>
+<p class="price">PKR 3,200</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-pens"><div class="thumb"><img src="images/stationery/pens.jpg" alt="Colored pens and markers in a holder" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Pens and Markers</span></p><h3>Pens &amp; Markers Set</h3><p class="meta">Sold by Iqra L. · BS DS</p>
+<p class="price">PKR 450</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-draw"><div class="thumb"><img src="images/stationery/drawing-set.jpg" alt="Set square, protractor and compass" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Drawing Instruments</span></p><h3>Drawing Instrument Box</h3><p class="meta">Sold by Saad P. · BArch</p>
+<p class="price">PKR 800</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+</div></section>
+<section class="sec" id="accessories"><h2>Student Accessories</h2><div class="grid">
+<article class="card" id="p-bag"><div class="thumb"><img src="images/accessories/backpack.jpg" alt="Purple student backpack" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Backpacks</span></p><h3>Laptop Backpack</h3><p class="meta">Sold by Amna Z. · BS CS</p>
+<p class="price">PKR 2,600</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-bottle"><div class="thumb"><img src="images/accessories/water-bottle.jpg" alt="Orange water bottle with a CC label" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Water Bottles</span></p><h3>Insulated Water Bottle</h3><p class="meta">Sold by Owais D. · BS ME</p>
+<p class="price">PKR 700</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-watch"><div class="thumb"><img src="images/accessories/watch.jpg" alt="Analog wrist watch with a black strap" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge used">Used</span> <span class="badge">Watches</span></p><h3>Analog Wrist Watch</h3><p class="meta">Sold by Laiba C. · BBA</p>
+<p class="price">PKR 3,900</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+<article class="card" id="p-desk"><div class="thumb"><img src="images/accessories/desk-organizer.jpg" alt="Desk organizer holding colored pens" width="600" height="450" loading="lazy"></div>
+<div class="body"><p><span class="badge new">New</span> <span class="badge">Desk Accessories</span></p><h3>Desk Organizer</h3><p class="meta">Sold by Hassan G. · BS SE</p>
+<p class="price">PKR 850</p><a class="btn btn-sm" href="sell.html#order">Buy Now</a></div></article>
+</div></section>
+</div>
+</main>
+<footer class="footer"><div class="wrap"><div class="foot-grid">
+<div><h3>CampusCart</h3><p>Your Campus. Your Marketplace.</p><p>A student-only marketplace for affordable, reusable academic and everyday products.</p></div>
+<div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="marketplace.html">Marketplace</a></li><li><a href="sell.html">Sell an Item</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+<div><h3>Categories</h3><ul><li><a href="marketplace.html#books">Books &amp; Study Material</a></li><li><a href="marketplace.html#electronics">Laptops &amp; Electronics</a></li><li><a href="marketplace.html#hostel">Hostel Essentials</a></li><li><a href="marketplace.html#stationery">Academic Stationery</a></li><li><a href="marketplace.html#accessories">Student Accessories</a></li></ul></div>
+<div><h3>Contact</h3><ul><li>campuscart.official@gmail.com</li><li>+92 345 5544791</li><li>Student Facilitation Center, FAST NUCES</li></ul>
+<p class="social"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+</div><p class="copy">&copy; 2026 CampusCart.  All rights reserved.</p></div></footer>
+</body>
+</html>
 
