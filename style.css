@@ -272,3 +272,60 @@ details p{padding:0 1.2rem 1rem}
     letter-spacing: 1.5px;
     margin-bottom: .4rem;
 }
+.team-content h3 {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    color: #292321;
+    margin-bottom: .6rem;
+}
+
+.team-content p {
+    color: #625C58;
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 1.2rem;
+}
+
+
+/* Team Quote */
+
+.team-content blockquote {
+    background: #FAF7F3;
+    border-left: 4px solid #B47762;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    color: #514742;
+    font-style: italic;
+    font-size: .98rem;
+    line-height: 1.7;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+    .team-section {
+        padding: 3rem 0;
+    }
+
+    .team-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+        padding: 2rem 1.3rem;
+    }
+
+    .team-avatar {
+        width: 130px;
+        height: 130px;
+        font-size: 2rem;
+    }
+
+    .team-content h3 {
+        font-size: 1.5rem;
+    }
+    .team-content blockquote {
+        text-align: left;
+    }
+}
