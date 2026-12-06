@@ -1,1 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="List a product for sale or send an order inquiry on CampusCart.">
+<title>CampusCart | Sell an Item</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="CampusCart home">Campus<b>Cart</b></a>
+<input type="checkbox" id="nav-toggle" class="sr" aria-label="Toggle menu"><label for="nav-toggle" class="burger" aria-hidden="true">&#9776;</label>
+<nav class="nav" aria-label="Main"><ul>
+<li><a href="index.html">Home</a></li>
+<li class="has-menu"><a href="marketplace.html">Marketplace</a><ul class="menu"><li><a href="marketplace.html#books">Books &amp; Study Material</a></li><li><a href="marketplace.html#electronics">Laptops &amp; Electronics</a></li><li><a href="marketplace.html#hostel">Hostel Essentials</a></li><li><a href="marketplace.html#stationery">Academic Stationery</a></li><li><a href="marketplace.html#accessories">Student Accessories</a></li></ul></li>
+<li><a href="sell.html" class="active">Sell an Item</a></li><li><a href="contact.html">Contact Us</a></li></ul>
+<a href="marketplace.html#search">&#128269; Search</a>
+</nav>
+</div></header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Sell an Item or Order</h1><p>List something you no longer need, or ask a seller about an item.</p>
+</div></section>
+<section class="section"><div class="wrap split">
+<div class="panel" id="sell"><h2>Sell Your Item</h2><p>Complete every required field, then send your listing.</p>
+<form action="mailto:listings@campuscart.example" method="post" enctype="text/plain">
+<label>Student full name<input type="text" name="name" required minlength="3" autocomplete="name"></label>
+<label>University email<input type="email" name="email" required pattern="[^@\s]+@[^@\s]+\.edu(\.pk)?" title="Use your university email, ending in .edu or .edu.pk"></label>
+<label>Contact number<input type="tel" name="phone" required pattern="[0-9+\- ]{10,15}" title="10 to 15 digits"></label>
+<label>Product name<input type="text" name="product" required></label>
+
+<label>Product category<select name="category" required><option value="">Choose a category</option><option>Books &amp; Study Material</option><option>Laptops &amp; Electronics</option><option>Hostel Essentials</option><option>Academic Stationery</option><option>Student Accessories</option></select></label>
+<label>Product description<textarea name="description" required minlength="20" placeholder="Edition, age, defects, what is included"></textarea></label>
+<fieldset><legend>Condition</legend><label><input type="radio" name="condition" value="New" required>New</label><label><input type="radio" name="condition" value="Used">Used</label></fieldset>
+<label>Expected selling price (PKR)<input type="number" name="price" required min="1" step="1"></label>
+<label>Product image URL<input type="url" name="image" placeholder="https://..."></label>
+
+<fieldset><legend>Preferred contact method</legend><label><input type="radio" name="contact" value="Email" required>Email</label><label><input type="radio" name="contact" value="WhatsApp">WhatsApp</label><label><input type="radio" name="contact" value="Phone">Phone call</label></fieldset>
+<button class="btn" type="submit">Submit Listing</button></form></div>
+<div class="panel" id="order"><h2>Purchase / Order Inquiry</h2><p>Ask a seller about an item you found in the marketplace.</p>
+<form action="mailto:orders@campuscart.example" method="post" enctype="text/plain">
+<label>Student name<input type="text" name="name" required minlength="3"></label>
+<label>University email<input type="email" name="email" required pattern="[^@\s]+@[^@\s]+\.edu(\.pk)?" title="Use your university email, ending in .edu or .edu.pk"></label>
+<label>Contact number<input type="tel" name="phone" required pattern="[0-9+\- ]{10,15}"></label>
+<label>Product name<input type="text" name="product" required list="items"></label>
+<datalist id="items"><option value="Data Structures in C++"><option value="Calculus Textbook"><option value="Programming Fundamentals"><option value="Engineering Notes Bundle"><option value="Dell Latitude i5, 8GB RAM"><option value="Mechanical Keyboard"><option value="Wireless Mouse"><option value="Over-Ear Headphones"><option value="LED Table Lamp"><option value="Electric Kettle 1.8L"><option value="Folding Study Table"><option value="Cotton Bedsheet Set"><option value="Ruled Notebooks Pack of 3"><option value="Scientific Calculator"><option value="Pens &amp; Markers Set"><option value="Drawing Instrument Box"><option value="Laptop Backpack"><option value="Insulated Water Bottle"><option value="Analog Wrist Watch"><option value="Desk Organizer"></datalist>
+<label>Quantity<input type="number" name="qty" required min="1" max="10" value="1"></label>
+
+<fieldset><legend>Delivery or pickup</legend><label><input type="radio" name="method" value="Pickup" required>Campus pickup</label><label><input type="radio" name="method" value="Delivery">Hostel delivery</label></fieldset>
+<label>Additional instructions<textarea name="notes"></textarea></label>
+<button class="btn" type="submit">Send Order Inquiry</button></form>
+<h3 style="margin-top:2rem">Order summary guide</h3>
+<p>Item Total = Product Price &times; Quantity. Grand Total = Item Total + Applicable Charges.</p>
+<table><tr><th>Item</th><th>Price &times; Qty</th><th>Charge</th><th>Total</th></tr>
+<tr><td>Programming Fundamentals</td><td>1,500 &times; 2 = 3,000</td><td>100 (delivery)</td><td>PKR 3,100</td></tr>
+<tr><td>Ruled Notebooks Pack</td><td>650 &times; 1 = 650</td><td>0 (pickup)</td><td>PKR 650</td></tr></table>
+</div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="foot-grid">
+<div><h3>CampusCart</h3><p>Your Campus. Your Marketplace.</p><p>A student-only marketplace for affordable, reusable academic and everyday products.</p></div>
+<div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="marketplace.html">Marketplace</a></li><li><a href="sell.html">Sell an Item</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+<div><h3>Categories</h3><ul><li><a href="marketplace.html#books">Books &amp; Study Material</a></li><li><a href="marketplace.html#electronics">Laptops &amp; Electronics</a></li><li><a href="marketplace.html#hostel">Hostel Essentials</a></li><li><a href="marketplace.html#stationery">Academic Stationery</a></li><li><a href="marketplace.html#accessories">Student Accessories</a></li></ul></div>
+<div><h3>Contact</h3><ul><li>campuscart.official@gmail.com</li><li>+92 345 5544791</li><li>Student Facilitation Center, FAST NUCES</li></ul>
+<p class="social"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+</div><p class="copy">&copy; 2026 CampusCart. All rights reserved.</p></div></footer>
+</body>
+</html>
 
