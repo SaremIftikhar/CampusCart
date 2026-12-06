@@ -185,3 +185,90 @@ details p{padding:0 1.2rem 1rem}
     color: #292321;
     margin-bottom: .8rem;
 }
+
+.team-heading p {
+    color: #77716D;
+    font-size: 1rem;
+}
+
+
+/* Team Container */
+
+.team-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+/* Individual Team Card */
+
+.team-card {
+    display: flex;
+    align-items: center;
+    gap: 3.5rem;
+    padding: 2.5rem 3rem;
+    background: #FFFFFF;
+    border: 1px solid #EAE2DC;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px rgba(60, 40, 30, .06);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(60, 40, 30, .12);
+}
+
+
+/* Circular Avatar */
+
+
+/* Circular Team Profile Images */
+
+.team-avatar {
+    flex-shrink: 0;
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #F1E8E1;
+    box-shadow: 0 8px 20px rgba(60, 40, 30, .15);
+    
+    /* Ensure perfect circular shape */
+    aspect-ratio: 1 / 1;
+}
+
+.team-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+.female-avatar {
+    background: linear-gradient(135deg, #A66B78, #693C4D);
+}
+
+.male-avatar {
+    background: linear-gradient(135deg, #98634F, #482D27);
+}
+
+
+/* Team Information */
+
+.team-content {
+    flex: 1;
+}
+
+.team-role {
+    display: inline-block;
+    color: #B47762;
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: .4rem;
+}
